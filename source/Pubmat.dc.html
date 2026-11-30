@@ -365,12 +365,16 @@
           </sc-if>
           <img src="{{ photo }}" alt="" data-pm-photo="1" data-pm-el="photo" loading="lazy" decoding="async" style="{{ photoImgStyle }}">
           <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(7,44,85,0) 42%, rgba(7,44,85,.55) 72%, var(--rawcs-blue-darker) 100%);pointer-events:none"></div>
+          <div style="position:absolute;inset:0;background:{{ givTopScrim }};pointer-events:none"></div>
         </div>
       </sc-if>
-      <span style="position:absolute;right:{{ givStar1R }};top:{{ givStar1T }};font-size:4.2cqw;line-height:1;color:var(--rawcs-gold);pointer-events:none">✦</span>
-      <span style="position:absolute;right:{{ givStar2R }};top:{{ givStar2T }};font-size:2.4cqw;line-height:1;color:var(--rawcs-gold);opacity:.75;pointer-events:none">✦</span>
-      <span style="position:absolute;right:{{ givStar3R }};top:{{ givStar3T }};font-size:1.8cqw;line-height:1;color:var(--rawcs-gold);opacity:.55;pointer-events:none">✦</span>
-      <sc-if value="{{ givNoPhoto }}" hint-placeholder-val="{{ false }}">
+      <span style="display:{{ givStarShow }};position:absolute;right:{{ givStar1R }};top:{{ givStar1T }};font-size:4.2cqw;line-height:1;color:var(--rawcs-gold);pointer-events:none">✦</span>
+      <span style="display:{{ givStarShow }};position:absolute;right:{{ givStar2R }};top:{{ givStar2T }};font-size:2.4cqw;line-height:1;color:var(--rawcs-gold);opacity:.75;pointer-events:none">✦</span>
+      <span style="display:{{ givStarShow }};position:absolute;right:{{ givStar3R }};top:{{ givStar3T }};font-size:1.8cqw;line-height:1;color:var(--rawcs-gold);opacity:.55;pointer-events:none">✦</span>
+      <sc-if value="{{ givCampaignOn }}" hint-placeholder-val="{{ false }}">
+        <img src="{{ givCampaignSrc }}" alt="Share Hope. Change Lives. Together. A RAWCS giving season" data-pm-el="campaign" decoding="async" style="position:absolute;left:9cqw;top:{{ givCampaignTop }};width:{{ givCampaignW }};height:auto;display:block;pointer-events:none;filter:{{ givCampaignShadow }}">
+      </sc-if>
+      <sc-if value="{{ givNoPhotoStars }}" hint-placeholder-val="{{ false }}">
         <span style="position:absolute;left:14cqw;top:12cqw;font-size:2.2cqw;line-height:1;color:var(--rawcs-gold);opacity:.5;pointer-events:none">✦</span>
         <span style="position:absolute;right:22cqw;top:20cqw;font-size:3cqw;line-height:1;color:var(--rawcs-gold);opacity:.8;pointer-events:none">✦</span>
       </sc-if>
@@ -395,7 +399,7 @@
           <span style="font-family:'Libre Baskerville', 'Baskerville MT Std', Baskerville, Georgia, serif;font-style:italic;font-size:{{ givLineF }};line-height:1.3;color:#fff;text-wrap:balance">{{ giftLine }}</span>
         </sc-if>
         <sc-if value="{{ givHasNote }}" hint-placeholder-val="{{ true }}">
-          <span style="max-width:88%;font-family:var(--font-body, var(--font-sans));font-size:{{ givNoteF }};line-height:1.45;color:rgba(255,255,255,.86);text-wrap:pretty">{{ note }}</span>
+          <span style="max-width:88%;font-family:var(--font-body, var(--font-sans));font-size:{{ givNoteF }};line-height:1.45;color:rgba(255,255,255,.86);text-wrap:pretty;white-space:pre-line">{{ note }}</span>
         </sc-if>
       </div>
       <div style="position:absolute;left:9cqw;right:6cqw;bottom:{{ givCtaBottom }};display:flex;align-items:flex-end;justify-content:space-between;gap:3cqw;pointer-events:none">
@@ -588,10 +592,11 @@ const LOGO_WIDTH = {
   rare: 22, rareWhite: 22,
   medishare: 30, medishareWhite: 30,
   aram: 34, aramWhite: 34,
-  emblem: 16
+  emblem: 16,
+  shareHope: 44, shareHopeWhite: 44, shareHopeStacked: 24, shareHopeStackedWhite: 24
 };
-const LIGHT_PAIR = { lockupWhite: 'lockupColour', abnbWhite: 'abnbColour', rawcsWhite: 'rawcs', rareWhite: 'rare', medishareWhite: 'medishare', aramWhite: 'aram' };
-const DARK_PAIR = { lockupColour: 'lockupWhite', abnbColour: 'abnbWhite', rawcs: 'rawcsWhite', rare: 'rareWhite', medishare: 'medishareWhite', aram: 'aramWhite' };
+const LIGHT_PAIR = { shareHopeWhite: 'shareHope', shareHopeStackedWhite: 'shareHopeStacked', lockupWhite: 'lockupColour', abnbWhite: 'abnbColour', rawcsWhite: 'rawcs', rareWhite: 'rare', medishareWhite: 'medishare', aramWhite: 'aram' };
+const DARK_PAIR = { shareHope: 'shareHopeWhite', shareHopeStacked: 'shareHopeStackedWhite', lockupColour: 'lockupWhite', abnbColour: 'abnbWhite', rawcs: 'rawcsWhite', rare: 'rareWhite', medishare: 'medishareWhite', aram: 'aramWhite' };
 
 // Where the draggable text block starts, per layout. Split and banner put the
 // message over the photo; full-bleed sits it low over the wash.
@@ -618,8 +623,26 @@ const CTA_STYLE = {
 
 const DEFAULT_ORDER = ['kicker', 'headline', 'highlight', 'ctas'];
 
+// December 2026 photo slots: a frame may point at assets/photos/dec*.jpg before the file
+// has been uploaded. Each such path is checked once; until it loads, the pubmat shows its
+// text-only layout instead of a broken image.
+const PHOTO_PROBE = {};
+const PHOTO_WAIT = {};
+
 class Component extends DCLogic {
-  state = { slotFilled: false };
+  state = { slotFilled: false, probeTick: 0 };
+
+  photoReady(src) {
+    if (PHOTO_PROBE[src] === true) return true;
+    (PHOTO_WAIT[src] = PHOTO_WAIT[src] || new Set()).add(this);
+    if (PHOTO_PROBE[src] === undefined) {
+      PHOTO_PROBE[src] = false;
+      const im = new Image();
+      im.onload = () => { PHOTO_PROBE[src] = true; (PHOTO_WAIT[src] || []).forEach(c => { try { c.setState({ probeTick: Date.now() }); } catch (e) {} }); };
+      im.src = src;
+    }
+    return false;
+  }
   _root = React.createRef();
 
   // A photo dropped straight onto the slot lives inside the web component's own
@@ -659,6 +682,7 @@ class Component extends DCLogic {
   }
 
   componentWillUnmount() {
+    Object.keys(PHOTO_WAIT).forEach(k => PHOTO_WAIT[k].delete(this));
     clearInterval(this._wait);
     clearInterval(this._slotWatch);
   }
@@ -708,7 +732,8 @@ class Component extends DCLogic {
     const ready = readyKey ? (art[readyKey] || readyKey) : '';
     const photoKey = p.photo || '';
     // A vault token whose image has not been read back yet is not a usable src.
-    const photo = photoKey ? (art[photoKey] || (photoKey.slice(0, 6) === 'vault:' ? '' : photoKey)) : '';
+    let photo = photoKey ? (art[photoKey] || (photoKey.slice(0, 6) === 'vault:' ? '' : photoKey)) : '';
+    if (photo && /^assets\/photos\/(dec|nov30)/.test(photo) && !this.photoReady(photo)) photo = '';
     // An MP4 held on the frame. Same vault-token rule as a photo: a token that
     // has not been read back yet is not a playable src.
     const videoKey = p.video || '';
@@ -959,7 +984,16 @@ class Component extends DCLogic {
         return {
           givPhotoH: sq ? '58%' : '62%',
           givNoPhoto: !photoOn,
-          givTextTop: photoOn ? 'auto' : (sq ? '10cqw' : '14cqw'),
+          // December 2026 "Share Hope" season: season 'shareHope' adds the campaign logo top left;
+          // 'shareHopeQuiet' adds it without the gold stars; 'quiet' drops both (remembrance posts).
+          givCampaignOn: (p.season === 'shareHope' || p.season === 'shareHopeQuiet') && !!((window.RAWCS_LOGOS || {}).shareHopeWhite),
+          givCampaignSrc: (window.RAWCS_LOGOS || {}).shareHopeWhite || '',
+          givCampaignTop: sq ? '6cqw' : '8cqw', givCampaignW: sq ? '34cqw' : '40cqw',
+          givCampaignShadow: photoOn ? 'drop-shadow(0 0.3cqw 1.2cqw rgba(7,44,85,.6))' : 'none',
+          givTopScrim: (photoOn && (p.season === 'shareHope' || p.season === 'shareHopeQuiet')) ? 'linear-gradient(180deg, rgba(7,44,85,.9) 0%, rgba(7,44,85,.6) 24%, rgba(7,44,85,0) 46%)' : 'none',
+          givStarShow: (p.season === 'shareHopeQuiet' || p.season === 'quiet') ? 'none' : 'block',
+          givNoPhotoStars: !photoOn && !(p.season === 'shareHopeQuiet' || p.season === 'quiet' || p.season === 'shareHope'),
+          givTextTop: photoOn ? 'auto' : ((p.season === 'shareHope' || p.season === 'shareHopeQuiet') ? (sq ? '24cqw' : '30cqw') : (sq ? '10cqw' : '14cqw')),
           givTextBottom: sq ? '19cqw' : '24cqw',
           givJustify: photoOn ? 'flex-end' : 'center',
           givGap: f(2.2),

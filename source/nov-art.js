@@ -1,6 +1,7 @@
 // November 2026 pubmats, draft 2 (supplied 30 Oct, r1133). Also replaces the RACG carousel art (rcg1-5).
 // 11 Nov 2026 (r-art11): *c / nv01d keys carry the copy-doc text edits and the larger Rotary/RAWCS lockup.
 // 11 Nov 2026 (r-l15): logos at 1.5x on every pubmat; the current keys point to the -l15 files.
+// 30 Nov 2026: nv30gm is the MediShare General Manager recruitment pubmat (built to the senior designer brief).
 // Each key maps to an image file in assets/final/.
 window.RAWCS_ART_NOV = {
   "nv01": "assets/final/nv01.jpg",
@@ -38,6 +39,7 @@ window.RAWCS_ART_NOV = {
   "nv12c": "assets/final/nv12-l15.jpg",
   "nv13c": "assets/final/nv13-l15.jpg",
   "nv14c": "assets/final/nv14-l15.jpg",
+  "nv30gm": "assets/final/nv30gm.jpg",
   "rcg1c": "assets/final/rcg1-l15.jpg",
   "rcg2c": "assets/final/rcg2-l15.jpg",
   "rcg3c": "assets/final/rcg3-l15.jpg",

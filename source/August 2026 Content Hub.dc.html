@@ -2549,7 +2549,8 @@ const LOGO_OPTIONS = [
   { key: 'rare', label: 'RARE' },
   { key: 'medishare', label: 'MediShare' },
   { key: 'aram', label: 'ARAM' },
-  { key: 'emblem', label: 'Rotary emblem' }
+  { key: 'emblem', label: 'Rotary emblem' },
+  { key: 'shareHopeWhite', label: 'Share Hope (giving season)' }
 ];
 
 const TEMPLATE_LABEL = { giving: 'Season of giving', photo: 'Full-bleed photo', split: 'Photo + solid panel', statement: 'Statement card', banner: 'Footer banner', reel: 'Video / reel frame', none: 'No design' };
@@ -4474,7 +4475,7 @@ const ADDED_POSTS = [
 ];
 const RETIRED_POSTS = ["s7","s14","adhoc-mu6bejit","adhoc-mtwosatu","adhoc-mup1zlie","oct-erk-cyclone"];
 // Superseded build-added posts: dropped from any saved copy so a stale local version never shadows the build.
-const SUPERSEDED_POSTS = ["oct-erk-cyclone","nov-concert-tomorrow"];
+const SUPERSEDED_POSTS = ["oct-erk-cyclone","nov-concert-tomorrow","dec-koolewong","dec-safe-hands","dec-png-bushfire","dec-after-the-floods"];
 // Published photo + layout layer. 17-24 September carries the five Nepal appeal
 // videos plus the Nepal Appeal 3 pubmat on the 21st.
 const BAKED_EDITS = {
@@ -5905,6 +5906,745 @@ const BAKED_EDITS = {
 // text) and the larger Rotary/RAWCS logo artwork. Folded into the baked edits for anyone
 // opening the hub fresh, and applied once over a browser's saved edits (applyPatches) so the
 // update also shows where someone has edited in the hub before.
+// 27 November 2026: December 2026 caption pack (Share Hope. Change Lives. Together.), r1129:
+// three carousels (2, 8, 23 Dec), no statistics, no photos reused from earlier posts;
+// photo posts point at assets/photos/dec*.jpg slots that fill in once uploaded to the repo.
+// 13 new posts from 2 to 31 December; the 1 December volunteer post stays as it was.
+// 30 November 2026: caption pack r1115. One carousel (2 Dec); Koolewong, Safe Hands,
+// the PNG bushfire post and the 2022 flood story are out (SUPERSEDED_POSTS) and Taree,
+// Dignity Vending Machine, Towards Respectful Relationships and Refugee Families are in.
+// Photo slots follow the post date (dec06, dec08, dec10, dec23 and so on).
+// Added for fresh visitors here, and once into a browser's saved posts through PATCHES below.
+const DEC_POSTS = [
+ {
+  "id": "dec-share-hope-launch",
+  "dateISO": "2026-12-02",
+  "slotLabel": "2",
+  "category": "Appeals and fundraising",
+  "pillar": "Faces and field stories",
+  "ask": "Donate to RAWCS",
+  "source": "The December posts in this hub. RAWCS donation page, donations.rawcs.com.au/64-2023-24.",
+  "projectId": "64-2023-24",
+  "link": "https://donations.rawcs.com.au/64-2023-24",
+  "format": "carousel",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "Ready.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 1, Season of giving; Carousel, 5 slides). Source: The December posts in this hub. RAWCS donation page, donations.rawcs.com.au/64-2023-24.\n\nFrom the pack: Note: Same link as the 28 November post, a RAWCS-wide donation page, so the ask is not tied to one project. Note: Previews only projects that appear later in December. Nothing already posted on the hub is repeated. Note: The link was checked on 30 November 2026. It is General Donations to RAWCS (64 of 2023-24, RARF), a RAWCS-wide page. Note: The first story on the carousel changed on 30 November 2026 from Safe Hands Bursaries to the Dignity Vending Machine (10 December).\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo in place (assets/photos/dec02-cover.jpg): Dignity Vending Machine launch group, Rotary Club of The Ponds report (cover photo). Consent still to be confirmed by RAWCS.",
+  "statusType": "notstarted",
+  "caption": "This season of giving, we would like you to meet some of the people Rotarians have been looking after. https://donations.rawcs.com.au/64-2023-24\n\nSwipe to meet them. Visitors to a Blacktown library who can pick up free essentials with dignity. Students in Taree finding a way into university. Children in Sydney who get a box of good food every week. People moving into furnished homes after homelessness in Western Australia.\n\nWe will tell each story properly over the coming weeks. Different places, same idea. Someone sees a need and gets on with it, and RAWCS helps them do it properly.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Share Hope. Change Lives. Together. launch",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec02-cover.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "",
+    "headline": "Meet the people Rotarians look after",
+    "highlight": "",
+    "giftLine": "",
+    "note": "",
+    "ctas": [],
+    "brief": "Slide 1 of 5 from the December 2026 caption pack.\n\nCover photo: Real photo of Rotarians and volunteers working together on a project in Australia, supplied by RAWCS (consent confirmed by RAWCS).\n\nFooter on every slide: tricolour stripe."
+   },
+   {
+    "readyImage": "",
+    "photo": "",
+    "video": "",
+    "videoName": "",
+    "kicker": "",
+    "headline": "Dignity at the library",
+    "highlight": "",
+    "giftLine": "",
+    "note": "",
+    "ctas": [],
+    "brief": "Slide 2 of 5 from the December 2026 caption pack.\n\nFooter on every slide: tricolour stripe."
+   },
+   {
+    "readyImage": "",
+    "photo": "",
+    "video": "",
+    "videoName": "",
+    "kicker": "",
+    "headline": "A way into university",
+    "highlight": "",
+    "giftLine": "",
+    "note": "",
+    "ctas": [],
+    "brief": "Slide 3 of 5 from the December 2026 caption pack.\n\nFooter on every slide: tricolour stripe."
+   },
+   {
+    "readyImage": "",
+    "photo": "",
+    "video": "",
+    "videoName": "",
+    "kicker": "",
+    "headline": "Good food, every week",
+    "highlight": "",
+    "giftLine": "",
+    "note": "",
+    "ctas": [],
+    "brief": "Slide 4 of 5 from the December 2026 caption pack.\n\nFooter on every slide: tricolour stripe."
+   },
+   {
+    "readyImage": "",
+    "photo": "",
+    "video": "",
+    "videoName": "",
+    "kicker": "",
+    "headline": "Somewhere to call home",
+    "highlight": "",
+    "giftLine": "",
+    "note": "",
+    "ctas": [
+     {
+      "label": "Donate to RAWCS",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Slide 5 of 5 from the December 2026 caption pack.\n\nFooter on every slide: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-behind-every-project",
+  "dateISO": "2026-12-04",
+  "slotLabel": "3",
+  "category": "Appeals and fundraising",
+  "pillar": "Rotarian enablement",
+  "ask": "Donate to RAWCS",
+  "source": "RAWCS standardised presentation (May 2026): benefits of registering a project. RAWCS leaflet: what RAWCS provides.",
+  "projectId": "",
+  "link": "https://rawcs.org.au/donation/",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "rawcs.org.au",
+  "season": "shareHope",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 1, Season of giving; Single image). Source: RAWCS standardised presentation (May 2026): benefits of registering a project. RAWCS leaflet: what RAWCS provides.\n\nFrom the pack: HOLD: confirm the list of project benefits is still current. Note: The hub already has similar posts on 28 August (Turning a club idea into a registered project) and 22 November (What does a RACG project look like?). Check this one adds something new. Note: The General Donations page (64 of 2023-24) was checked on 30 November 2026. It confirms RARF has Deductible Gift Recipient status. Note: Links on rawcs.org.au could not be reopened in this check. Click the link before scheduling.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo in place (assets/photos/dec04.jpg): Tiny Homes, Perth One Pager (47 of 2023-24), standing in for a Rotary club at work. Consent still to be confirmed by RAWCS.",
+  "statusType": "hold",
+  "caption": "When you give to RAWCS, who is on the other end? https://rawcs.org.au/donation/\n\nPicture a Rotary club that spots a need in its own town. The club registers a project with RAWCS, and RAWCS takes on the parts that can swallow a volunteer's time. Approvals. Tax deductibility. Volunteer insurance. Compliance.\n\nThat leaves the club free to look after the people it set out to help. So a gift this season of giving reaches a project run by Rotarians, many of them close to home.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Behind every project, a local Rotary club",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec04.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Season of giving",
+    "headline": "Behind every gift, a Rotary club close to home",
+    "highlight": "RAWCS looks after the paperwork.",
+    "giftLine": "The club looks after the people.",
+    "note": "Approvals and compliance\nTax deductibility\nVolunteer insurance",
+    "ctas": [
+     {
+      "label": "Donate to RAWCS",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo of four Rotarians in club shirts outside a home their club helped furnish, from the RAWCS One Pager for Tiny Homes, Perth (project 47 of 2023-24). It stands in for a Rotary club at work and is not this post's own project, so swap it if RAWCS prefers. Confirm all four agree to be shown.\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-unlocking-education-taree",
+  "dateISO": "2026-12-06",
+  "slotLabel": "4",
+  "category": "Cause spotlight",
+  "pillar": "Faces and field stories",
+  "ask": "Support the students",
+  "source": "RAWCS project page, project 40 of 2025-26 (RABS, Rotary Club of Taree on Manning, District 9660), donations.rawcs.com.au/40-2025-26.",
+  "projectId": "40-2025-26",
+  "link": "https://donations.rawcs.com.au/40-2025-26",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 1, Season of giving; Single image). Source: RAWCS project page, project 40 of 2025-26 (RABS, Rotary Club of Taree on Manning, District 9660), donations.rawcs.com.au/40-2025-26.\n\nFrom the pack: HOLD: the page does not say whether the project is open. It carries a live donation form, so confirm with RAWCS before posting. Note: Taree and the Mid Coast area of New South Wales are named on the RAWCS page (checked 30 November 2026). Not posted on the hub in earlier months. Note: Replaces Koolewong, which has a RAWCS project page but no donation form. Note: The page names no individuals. Keep photos to the campus and Rotarians, with no students identifiable unless consent is confirmed.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo slot: upload a new photo (not one already used on the hub, consent confirmed by RAWCS) to the GitHub repo as assets/photos/dec06.jpg. The pubmat stays text only until that file is live, then switches to the photo layout by itself.",
+  "statusType": "hold",
+  "caption": "For some people in regional New South Wales, university has always felt like someone else's plan. https://donations.rawcs.com.au/40-2025-26\n\nIn Taree, the Rotary Club of Taree on Manning is working with Taree Universities Campus to remove what gets in the way. The campus is a place where students can study, get support and meet other people from their community. It is open to people of any age, including those who have felt isolated, short on confidence or short on money.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Unlocking Education, Taree",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec06.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Share Hope",
+    "headline": "A way into university, close to home",
+    "highlight": "Unlocking Education, Taree NSW",
+    "giftLine": "Rotary and Taree Universities Campus, together.",
+    "note": "Support for students of any age\nRotary Club of Taree on Manning",
+    "ctas": [
+     {
+      "label": "Support the students",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo of Taree Universities Campus or Rotarians with the campus team, with no students identifiable unless consent is confirmed by RAWCS. The RAWCS page carries only logos, so ask the Rotary Club of Taree on Manning or the campus for one.\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-my-home-wa",
+  "dateISO": "2026-12-08",
+  "slotLabel": "5",
+  "category": "Cause spotlight",
+  "pillar": "Faces and field stories",
+  "ask": "Support My Home",
+  "source": "RAWCS donation page, project 7 of 2020-21 (Rotary Club of Osborne Park, District 9423), donations.rawcs.com.au/7-2020-21.",
+  "projectId": "7-2020-21",
+  "link": "https://donations.rawcs.com.au/7-2020-21",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "Ready.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 2, Bondi, one year on; Single image). Source: RAWCS donation page, project 7 of 2020-21 (Rotary Club of Osborne Park, District 9423), donations.rawcs.com.au/7-2020-21.\n\nFrom the pack: Note: The RAWCS page (7 of 2020-21) was checked on 30 November 2026. It has a live donation form and no closing date. Note: Australian project. Replaces the \"How to give\" post. Note: Moved from 06 December to 08 December on 30 November 2026.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo in place (assets/photos/dec08.jpg): My Home One Pager (7 of 2020-21), path between the homes. Consent still to be confirmed by RAWCS.",
+  "statusType": "notstarted",
+  "caption": "In Western Australia, there are people with nowhere to call home tonight.\n\nRotary clubs are doing one practical thing about it. https://donations.rawcs.com.au/7-2020-21\n\nWhen My Home Australasia builds a permanent home for someone coming out of homelessness, Rotary clubs fill it with furniture and household goods, so it is ready to live in. It started in Fremantle and has since reached other regions.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Rotary My Home Project, Western Australia",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec08.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Season of giving",
+    "headline": "A home is more than four walls",
+    "highlight": "Rotary My Home Project, Western Australia",
+    "giftLine": "Furniture and household goods for people leaving homelessness.",
+    "note": "Started in Fremantle\nRotary clubs working with My Home Australasia",
+    "ctas": [
+     {
+      "label": "Support My Home",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo from the RAWCS One Pager for project 7 of 2020-21: the path between the My Home homes, with no people shown. The same One Pager has a bedroom and a kitchen with no people as alternatives. Confirm rights with RAWCS and My Home Australasia.\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-dignity-vending-blacktown",
+  "dateISO": "2026-12-10",
+  "slotLabel": "6",
+  "category": "Cause spotlight",
+  "pillar": "Faces and field stories",
+  "ask": "Support the project",
+  "source": "RAWCS donation page, project 2 of 2021-22 (RABS), donations.rawcs.com.au/2-2021-22, and the Rotary Club of The Ponds report in the RAWCS One Pager library (Dignity Vending Machine, Max Webber Library, Blacktown NSW).",
+  "projectId": "2-2021-22",
+  "link": "https://donations.rawcs.com.au/2-2021-22",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 2, Bondi, one year on; Single image). Source: RAWCS donation page, project 2 of 2021-22 (RABS), donations.rawcs.com.au/2-2021-22, and the Rotary Club of The Ponds report in the RAWCS One Pager library (Dignity Vending Machine, Max Webber Library, Blacktown NSW).\n\nFrom the pack: HOLD: project 2 is from 2021-22. The donation page is live and states no status, so confirm with RAWCS that it is open and that they want it shown. HOLD: confirm with the Rotary Club of The Ponds that the \"one of the most used machines\" wording is still true. It comes from their report for 2023. Note: The RAWCS page names no club. The club name comes from the One Pager report and the banner in its photos. Note: No figures are used, and none of the groups the library serves are named. Note: Replaces Safe Hands Bursaries, which has no donation page. Not on the hub in earlier months.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo in place (assets/photos/dec10.jpg): Rotary Club of The Ponds Dignity Vending Machine report. Consent still to be confirmed by RAWCS.",
+  "statusType": "hold",
+  "caption": "Some people go to a library for a book. Others go because they need something they cannot afford to buy. https://donations.rawcs.com.au/2-2021-22\n\nAt Max Webber Library in Blacktown, the Rotary Club of The Ponds installed a Dignity Vending Machine that gives out free sanitary products, and keeps it stocked. It has become one of the most used machines in the state's libraries.\n\nA small thing, offered without fuss, helps people feel looked after.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Dignity Vending Machine, Blacktown",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec10.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Share Hope",
+    "headline": "Dignity, free at the library",
+    "highlight": "Dignity Vending Machine, Blacktown NSW",
+    "giftLine": "Free sanitary products for people who need them.",
+    "note": "At Max Webber Library\nInstalled and stocked by the Rotary Club of The Ponds",
+    "ctas": [
+     {
+      "label": "Support the project",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo from the RAWCS One Pager for project 2 of 2021-22: two Rotarians holding packs beside the Dignity Vending Machine at the library. Both are adults at a public launch. Confirm with RAWCS and the Rotary Club of The Ponds that both agree to be shown. A text-only pubmat is the fallback.\n\nFooter: tricolour stripe.",
+    "photoY": 18,
+    "sqPhotoY": 14
+   }
+  ]
+ },
+ {
+  "id": "dec-after-bondi",
+  "dateISO": "2026-12-12",
+  "slotLabel": "7",
+  "category": "Awareness days and community",
+  "pillar": "Partnership and authority",
+  "ask": "Read about the appeal",
+  "source": "NSW Government release, 19 December 2025. RAWCS media release, 12 March 2026, on the first payments. RAWCS appeal page, project 49 of 2025-26.",
+  "projectId": "49-2025-26",
+  "link": "https://directory.rawcs.com.au/49-2025-26",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "directory.rawcs.com.au",
+  "season": "quiet",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 2, Bondi, one year on; Single image). Source: NSW Government release, 19 December 2025. RAWCS media release, 12 March 2026, on the first payments. RAWCS appeal page, project 49 of 2025-26.\n\nFrom the pack: HOLD: CEO sign-off needed before this goes out. Note: Payment amounts and the appeal total are left out of the caption on purpose. The RAWCS release has them if the CEO wants them added. Note: The appeal page (49 of 2025-26) was checked on 30 November 2026. It still asks for support and shows no closing date.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Text only by design.",
+  "statusType": "hold",
+  "caption": "After something like the Bondi attack, many people ask the same two questions. Where does the money go, and who looks after it? https://directory.rawcs.com.au/49-2025-26\n\nThis is how Unite for Bondi worked. Within a week of the attack on 14 December 2025, Rotary set up the appeal with the NSW Government and the Jewish Board of Deputies. RAWCS administers it, and the NSW Government decides who is eligible, working with community leaders. In March 2026, the first payments went to families of people who died and to survivors with severe physical injuries.\n\nMore payments will follow as needs arise, decided together with the NSW Government. We are honoured to have been trusted with it.",
+  "tags": [],
+  "topic": "After Bondi: what Rotary did",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "",
+    "video": "",
+    "videoName": "",
+    "kicker": "Unite for Bondi",
+    "headline": "How help reached Bondi families",
+    "highlight": "Rotary set it up. RAWCS administers it.",
+    "giftLine": "With the NSW Government and the Jewish Board of Deputies.",
+    "note": "Eligibility decided by the NSW Government with community leaders\nFirst payments made in March 2026",
+    "ctas": [
+     {
+      "label": "Read about the appeal",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Text only. Navy pubmat with no photo.\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-bondi-one-year",
+  "dateISO": "2026-12-14",
+  "slotLabel": "8",
+  "category": "Awareness days and community",
+  "pillar": "Emergency appeal",
+  "ask": "Unite for Bondi",
+  "source": "NSW Government, first anniversary commemorations page and Bondi attack support pages. RAWCS appeal page, project 49 of 2025-26.",
+  "projectId": "49-2025-26",
+  "link": "https://donations.rawcs.com.au/49-2025-26",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "quiet",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 2, Bondi, one year on; Single image). Source: NSW Government, first anniversary commemorations page and Bondi attack support pages. RAWCS appeal page, project 49 of 2025-26.\n\nFrom the pack: HOLD: CEO sign-off needed. Post in the morning, pause paid media and other posts that day, and check no scheduled post runs near 6.42pm. HOLD: confirm Unite for Bondi is still open for donations on 14 December. Note: The 12 and 14 December captions carry no slogan, because it reads wrongly in a week of remembrance.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Text only by design.",
+  "statusType": "hold",
+  "caption": "One year on from the Bondi attack, we are thinking of the people who lost someone, and of everyone still carrying that day.\n\nUnite for Bondi remains open for anyone who would like to support survivors and families. https://donations.rawcs.com.au/49-2025-26\n\nEveryone in NSW is encouraged to pause at 6.42pm today to reflect and remember. Thank you to everyone who has given to the appeal this year.\n\nIf today feels heavy, Lifeline is on 13 11 14, at any hour.",
+  "tags": [],
+  "topic": "One year on from Bondi",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "",
+    "video": "",
+    "videoName": "",
+    "kicker": "14 December 2025 to 14 December 2026",
+    "headline": "One year on. We remember.",
+    "highlight": "We are thinking of you.",
+    "giftLine": "Pause at 6.42pm to reflect and remember.",
+    "note": "Unite for Bondi remains open\nLifeline 13 11 14",
+    "ctas": [
+     {
+      "label": "Unite for Bondi",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Text only. Plain navy pubmat with no photo and no slogan lockup.\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-share-space",
+  "dateISO": "2026-12-16",
+  "slotLabel": "9",
+  "category": "Cause spotlight",
+  "pillar": "Faces and field stories",
+  "ask": "Help stock the shelves",
+  "source": "RAWCS donation page, project 70 of 2025-26 (RACG, Rotary Club of Rowville Lysterfield, District 9815), donations.rawcs.com.au/70-2025-26.",
+  "projectId": "70-2025-26",
+  "link": "https://donations.rawcs.com.au/70-2025-26",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "Ready.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 3, Share Hope; Single image). Source: RAWCS donation page, project 70 of 2025-26 (RACG, Rotary Club of Rowville Lysterfield, District 9815), donations.rawcs.com.au/70-2025-26.\n\nFrom the pack: Note: The RAWCS page (70 of 2025-26) names no town. Share Space Inc serves Rowville, Lysterfield and the Knox area, per volunteer.com.au. It has a live donation form and no stated status. Note: Australian project, not posted on the hub as far as the hub shows (checked 30 November 2026). Replaces Lirhanzo.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo slot: upload a new photo (not one already used on the hub, consent confirmed by RAWCS) to the GitHub repo as assets/photos/dec16.jpg. The pubmat stays text only until that file is live, then switches to the photo layout by itself.",
+  "statusType": "notstarted",
+  "caption": "There is a place in the community that never closes for families who need food or the basics. https://donations.rawcs.com.au/70-2025-26\n\nShare Space gives local families and individuals round the clock access to food, personal hygiene items and essential goods, plus emergency food packs and community support.\n\nThe Rotary Club of Rowville Lysterfield is helping it buy nutritious, good quality food from local suppliers, so the shelves stay stocked.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Share Space, food for local families",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec16.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Share Hope",
+    "headline": "The pantry that never closes",
+    "highlight": "Share Space, supported by Rotary",
+    "giftLine": "Round the clock access to food and essentials.",
+    "note": "Emergency food packs\nFood bought from local suppliers\nRotary Club of Rowville Lysterfield",
+    "ctas": [
+     {
+      "label": "Help stock the shelves",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo of the Share Space pantry or Rotarians delivering food, with no clients shown. The RAWCS page carries only logos, so ask Share Space Inc or the Rotary Club of Rowville Lysterfield for one (consent confirmed by RAWCS).\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-sydney-food-packages",
+  "dateISO": "2026-12-18",
+  "slotLabel": "10",
+  "category": "Cause spotlight",
+  "pillar": "Faces and field stories",
+  "ask": "Back the weekly boxes",
+  "source": "RAWCS donation page, project 42 of 2025-26 (RACG, Rotary Club of Sydney, District 9675), donations.rawcs.com.au/42-2025-26.",
+  "projectId": "42-2025-26",
+  "link": "https://donations.rawcs.com.au/42-2025-26",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 3, Share Hope; Single image). Source: RAWCS donation page, project 42 of 2025-26 (RACG, Rotary Club of Sydney, District 9675), donations.rawcs.com.au/42-2025-26.\n\nFrom the pack: HOLD: children involved. No photos of children unless RAWCS confirms consent. Note: The RAWCS page (42 of 2025-26) was checked on 30 November 2026. It has a live donation form and no stated status. Note: Australian project, not posted on the hub as far as the hub shows. Replaces YOSA.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo slot: upload a new photo (not one already used on the hub, consent confirmed by RAWCS) to the GitHub repo as assets/photos/dec18.jpg. The pubmat stays text only until that file is live, then switches to the photo layout by itself.",
+  "statusType": "hold",
+  "caption": "Every week, children in Sydney get a box of good food. https://donations.rawcs.com.au/42-2025-26\n\nThe Rotary Club of Sydney works with Sydney Food Share to deliver nutritious weekly food packages to children living in community housing, who go to the PCYC clubs at Woolloomooloo and Glebe/Balmain. It is a simple idea, and it shows up every week.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Food packages for children in Sydney",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec18.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Share Hope",
+    "headline": "A box of good food, every week",
+    "highlight": "Sydney Rotary Food Packages to Children in Need",
+    "giftLine": "Delivered with Sydney Food Share.",
+    "note": "Children in community housing\nPCYC Woolloomooloo and Glebe/Balmain",
+    "ctas": [
+     {
+      "label": "Back the weekly boxes",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo of food packages being packed or delivered by the Rotary Club of Sydney and Sydney Food Share, with no children shown. The RAWCS page carries only logos, so ask the club for one (consent confirmed by RAWCS).\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-respectful-relationships",
+  "dateISO": "2026-12-20",
+  "slotLabel": "11",
+  "category": "Cause spotlight",
+  "pillar": "Faces and field stories",
+  "ask": "Support the program",
+  "source": "RAWCS project page, project 67 of 2025-26 (RABS, Rotary Club of Kingscliff, District 9640), directory.rawcs.com.au/67-2025-26.",
+  "projectId": "67-2025-26",
+  "link": "https://donations.rawcs.com.au/67-2025-26",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHopeQuiet",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 3, Share Hope; Single image). Source: RAWCS project page, project 67 of 2025-26 (RABS, Rotary Club of Kingscliff, District 9640), directory.rawcs.com.au/67-2025-26.\n\nFrom the pack: HOLD: the page does not say whether the project is open. It carries a live donation form, so confirm with RAWCS before posting. HOLD: confirm RAWCS wants a support line on the post and that the 1800RESPECT number is current. Note: The page names no state or town. Kingscliff comes from the club name only. Note: Second domestic and family violence post of the month, after 10 December. Swap one out if that is too heavy for the lead up to the season of giving. Note: Replaces the Papua New Guinea post, which was taken out because no public page backs it.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Text only by design.",
+  "statusType": "hold",
+  "caption": "A camera can give a young person somewhere to put what they have been carrying. https://donations.rawcs.com.au/67-2025-26\n\nThe Rotary Club of Kingscliff is supporting Towards Respectful Relationships, a program for Year 10 students who have been affected by domestic and family violence. Over eight weeks, they make a film together, with support from school wellbeing staff. Taking part is voluntary, and the aim is to ease distress, build a sense of control and help young people feel less alone.\n\nIf you or someone you know needs support, 1800RESPECT is on 1800 737 732.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Towards Respectful Relationships, filmmaking for young people",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "",
+    "video": "",
+    "videoName": "",
+    "kicker": "Share Hope",
+    "headline": "Finding words through film",
+    "highlight": "Towards Respectful Relationships",
+    "giftLine": "A filmmaking program for Year 10 students affected by family violence.",
+    "note": "Supported by school wellbeing staff\nRotary Club of Kingscliff\nSupport: 1800RESPECT 1800 737 732",
+    "ctas": [
+     {
+      "label": "Support the program",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Text only. Navy pubmat with no photo, because the program is for young people affected by family violence and no participants may be shown.\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-refugee-families-vic",
+  "dateISO": "2026-12-23",
+  "slotLabel": "12",
+  "category": "Cause spotlight",
+  "pillar": "Faces and field stories",
+  "ask": "Support the families",
+  "source": "RAWCS donation page, project 13 of 2024-25 (RABS), donations.rawcs.com.au/13-2024-25, and the Rotary North Balwyn report in the RAWCS One Pager library (Helping Needy Refugee Families, Victoria).",
+  "projectId": "13-2024-25",
+  "link": "https://donations.rawcs.com.au/13-2024-25",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "On hold until the items below are confirmed.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 4, Wrap up and look ahead; Single image). Source: RAWCS donation page, project 13 of 2024-25 (RABS), donations.rawcs.com.au/13-2024-25, and the Rotary North Balwyn report in the RAWCS One Pager library (Helping Needy Refugee Families, Victoria).\n\nFrom the pack: HOLD: project 13 is from 2024-25. The donation page is live and states no status, so confirm with RAWCS that it is open and that funding for truck hire is still the need. HOLD: refugee families and children appear in the One Pager photos. Use only the truck photo, and only with consent confirmed by RAWCS. Note: No truckload counts or other figures are used. Note: Replaces the 2022 flood retrospective, which was four years old. Not on the hub in earlier months.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo in place (assets/photos/dec23.jpg): truck photo supplied 30/11/2026. Consent still to be confirmed by RAWCS.",
+  "statusType": "hold",
+  "caption": "Starting a new life is hard. It is easier in a home with a bed, a table and a working fridge. https://donations.rawcs.com.au/13-2024-25\n\nIn Victoria, Rotary North Balwyn collects good household goods that people no longer need and delivers them to newly arrived refugee families. Furniture, bedding, kitchen appliances, washing machines, even bicycles. What the project needs most is funding for truck hire.\n\nA gift this season of giving helps the next truck get where it is needed.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Refugee Families Support, Victoria",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec23.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Share Hope",
+    "headline": "A truckload of welcome",
+    "highlight": "Refugee Families Support, Victoria",
+    "giftLine": "Furniture and household goods for families starting again.",
+    "note": "Collected and delivered by Rotary North Balwyn\nGifts help pay for truck hire",
+    "ctas": [
+     {
+      "label": "Support the families",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo from the project's own RAWCS page (directory.rawcs.com.au/13-2024-25): a truck loaded with furniture, bedding and household goods, with no people shown. The copy on the page is 480 by 360 pixels, so ask RAWCS for the original. The One Pager for this project also holds photos of refugee families and children, which must not be used.\n\nFooter: tricolour stripe."
+   }
+  ]
+ },
+ {
+  "id": "dec-thank-you",
+  "dateISO": "2026-12-29",
+  "slotLabel": "13",
+  "category": "Volunteers and people",
+  "pillar": "Partnership and authority",
+  "ask": "Donate or volunteer",
+  "source": "December posts in this hub. RAWCS donation page and volunteer page.",
+  "projectId": "64-2023-24",
+  "link": "https://donations.rawcs.com.au/64-2023-24",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "donations.rawcs.com.au",
+  "season": "shareHope",
+  "status": "Ready.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 4, Wrap up and look ahead; Single image). Source: December posts in this hub. RAWCS donation page and volunteer page.\n\nFrom the pack: Note: Carries both asks, as week 4 requires. Donate and volunteer links are the same ones used earlier in the month. Note: The donate link was checked on 30 November 2026 (General Donations, 64 of 2023-24). The volunteer link could not be reopened in this check, so click it before scheduling.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo in place (assets/photos/dec29.jpg): Books in Homes, Moree East One Pager (6 of 2023-24), standing in for volunteers. Consent still to be confirmed by RAWCS.",
+  "statusType": "notstarted",
+  "caption": "Thank you for sharing your year with us. https://donations.rawcs.com.au/64-2023-24\n\nFrom free essentials at a Blacktown library to students finding a way into university in Taree, and from weekly food boxes for children in Sydney to furnished homes for people leaving homelessness in Western Australia, Rotarians did the work and ordinary people made it possible.\n\nIf you would like to start the new year by helping, the link above is the quickest way to give. Or you can give time. https://rawcs.org.au/volunteer/\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Thank you for the year",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec29.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "Thank you",
+    "headline": "You made this year possible",
+    "highlight": "Give. Or give time.",
+    "giftLine": "Either way, it reaches people.",
+    "note": "Donate: donations.rawcs.com.au\nVolunteer: rawcs.org.au/volunteer",
+    "ctas": [
+     {
+      "label": "Donate or volunteer",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo of two Rotary volunteers with books, from the RAWCS One Pager for Moree East Public School, Books in Homes (project 6 of 2023-24). It stands in for a thank you to volunteers and is not this post's own project, so swap it if RAWCS prefers. Confirm both agree to be shown. The other photos in that One Pager show schoolchildren and must not be used.\n\nFooter: tricolour stripe.",
+    "photoY": 50,
+    "sqPhotoY": 50
+   }
+  ]
+ },
+ {
+  "id": "dec-new-year",
+  "dateISO": "2026-12-31",
+  "slotLabel": "14",
+  "category": "Volunteers and people",
+  "pillar": "Rotarian enablement",
+  "ask": "Get involved",
+  "source": "RAWCS volunteer page, donation page and contact page. Benefits of registering a project, RAWCS standardised presentation (May 2026).",
+  "projectId": "",
+  "link": "https://rawcs.org.au/volunteer/",
+  "format": "single",
+  "variant": "giving",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite"
+  ],
+  "siteLabel": "rawcs.org.au",
+  "season": "shareHope",
+  "status": "Ready.\n\nUpdated 30 November 2026 from the December 2026 caption pack, r1115 (Week 4, Wrap up and look ahead; Single image). Source: RAWCS volunteer page, donation page and contact page. Benefits of registering a project, RAWCS standardised presentation (May 2026).\n\nFrom the pack: Note: Speaks to Rotarians as well as the public. Drop the last paragraph if RAWCS wants a public-only close. Note: Links on rawcs.org.au (volunteer, donation, contact us) could not be reopened in this check. Click each before scheduling.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Photo in place (assets/photos/dec31.jpg): Books in Homes, Moree East One Pager (6 of 2023-24), Rotarians by the giant pencils. Consent still to be confirmed by RAWCS.",
+  "statusType": "notstarted",
+  "caption": "However this year went for you, thank you for being part of ours.\n\nIf next year is the year you give a little time, start here. https://rawcs.org.au/volunteer/ If you would rather give, you can do that here. https://rawcs.org.au/donation/\n\nAnd if you are a Rotarian with an idea for a project in your own town, get in touch. https://rawcs.org.au/contact-us/ RAWCS can help you register it and look after the paperwork.\n\nShare Hope. Change Lives. Together.",
+  "tags": [],
+  "topic": "Into the new year",
+  "frames": [
+   {
+    "readyImage": "",
+    "photo": "assets/photos/dec31.jpg",
+    "video": "",
+    "videoName": "",
+    "kicker": "31 December 2026",
+    "headline": "Start the new year by helping",
+    "highlight": "Volunteer. Donate. Start something.",
+    "giftLine": "Share Hope. Change Lives. Together.",
+    "note": "rawcs.org.au/volunteer\nrawcs.org.au/donation",
+    "ctas": [
+     {
+      "label": "Get involved",
+      "tone": "gold"
+     }
+    ],
+    "brief": "Visual brief from the December 2026 caption pack.\n\nPhoto: Real photo of a community project in Australia, supplied by RAWCS (consent confirmed by RAWCS).\n\nFooter: tricolour stripe."
+   }
+  ]
+ }
+];
+DEC_POSTS.forEach(dp => { if (!ADDED_POSTS.some(x => x.id === dp.id)) ADDED_POSTS.push(JSON.parse(JSON.stringify(dp))); });
+// 30 November 2026: MediShare General Manager (volunteer role), added the same day from the client brief.
+const NOV30_POSTS = [
+ {
+  "id": "nov-medishare-gm",
+  "dateISO": "2026-11-30",
+  "slotLabel": "15",
+  "category": "Volunteers and people",
+  "pillar": "Rotarian enablement",
+  "ask": "Apply by 28 February 2027",
+  "source": "Client brief supplied 30/11/2026: MediShare General Manager (volunteer) role on volunteer.com.au, listing 251275; RAWCS directory, MediShare Project (RAOAF), project 6 of 2020-21",
+  "projectId": "6-2020-21",
+  "link": "https://www.volunteer.com.au/volunteering/251275/General-Manager-Medishare-Ltd",
+  "format": "single",
+  "variant": "giving",
+  "season": "quiet",
+  "gradient": "none",
+  "tint": "navy",
+  "align": "bottom",
+  "panelColour": "gold",
+  "logos": [
+   "lockupWhite",
+   "medishareWhite"
+  ],
+  "siteLabel": "volunteer.com.au",
+  "status": "Ready to post 30/11/2026 (added the same day, caption supplied by the client, same for Facebook, Instagram and LinkedIn).\n\nArtwork: dedicated recruitment pubmat (nv30gm, 1080 x 1350 px), rebuilt 30/11/2026 to the senior designer brief in the RAWCS pubmat system: Rotary Districts, RAWCS and MediShare logos, Now recruiting label, warehouse photo in a gold-framed card, tag chips (Volunteer role, Part time, Castle Hill NSW), headline and subline, stat strip ($10m health aid, 6 countries), red pill CTA Apply by 28 Feb 2027, tricolour footer stripe.\n\nPhoto in place (assets/photos/nov30-medishare.jpg): MediShare volunteers packing medical supplies in the warehouse, supplied 30/11/2026. Source is 480 x 360 px, so it is soft at full size. Real MediShare photo, not AI-generated; consent to be confirmed by RAWCS.\n\nReminder: the hub's 20 November MediShare donation post used a different photo, so this one won't repeat it.",
+  "statusType": "notstarted",
+  "caption": "MediShare is looking for its next General Manager.\n\nEvery year, Australian hospitals and health providers throw away an estimated $1 billion of medical equipment and supplies that can still be used. At the same time, hospitals and clinics in developing countries go without basic beds, mattresses and surgical supplies.\n\nMediShare was set up by RAWCS to close that gap. Its volunteers recover, check and prepare surplus medical goods, then ship them to health facilities that have asked for them. In 2025-26 that came to an estimated $10m in health aid across six countries.\n\nWith demand growing and a new three-year strategic plan coming in early 2027, the MediShare board is looking for a volunteer General Manager. The role leads the team, builds partnerships and puts the plan into action.\n\nThis is an unpaid, part time executive role in Castle Hill NSW. It's two days a week on site and about eight hours a week from home. Your background could be in business, government, health, the community sector or the military. Experience leading people matters most, and shipping or logistics experience is a bonus, not a must.\n\nIf you've been looking for a way to use your career experience for a cause that changes lives here and overseas, MediShare would love to hear from you.\n\nLearn more and apply by 28 February 2027 👉 https://www.volunteer.com.au/volunteering/251275/General-Manager-Medishare-Ltd",
+  "tags": [
+   "#RAWCS",
+   "#MediShare",
+   "#Rotary",
+   "#Volunteering",
+   "#GiveBack"
+  ],
+  "topic": "MediShare General Manager",
+  "frames": [
+   {
+    "kicker": "Volunteer role · Part time · Castle Hill NSW",
+    "headline": "Lead MediShare into",
+    "highlight": "its next chapter.",
+    "ctas": [
+     {
+      "label": "Apply by 28\u00a0Feb\u00a02027",
+      "tone": "red"
+     }
+    ],
+    "brief": "Visual brief (senior designer): single static post, 1080 x 1350 px (4:5), one file for Facebook, Instagram and LinkedIn. Use the existing RAWCS pubmat system, no new layout. Logo lockup: Australian Rotary Districts, RAWCS and MediShare. Tag chips: Volunteer role · Part time · Castle Hill NSW. Headline: Lead MediShare into its next chapter. Subline: Use your leadership experience to grow a charity that turns surplus medical equipment into better health care around the world. Stat strip (optional): $10m health aid shipped in 2025-26 · 6 countries reached. Pill CTA: Apply by 28 Feb 2027. Photo: a real MediShare photo, never AI-generated; best is volunteers sorting or packing medical goods in the warehouse, or a packed shipment. Mood: warm and capable, people at work. Keep text off faces.",
+    "readyImage": "nv30gm",
+    "photo": "assets/photos/nov30-medishare.jpg",
+    "video": "",
+    "videoName": "",
+    "giftLine": "Use your leadership experience to grow a charity that turns surplus medical equipment into better health care around the world.",
+    "note": "$10m health aid shipped in 2025-26 · 6 countries reached",
+    "scaleKicker": 0.86,
+    "scaleCta": 0.9
+   }
+  ]
+ }
+];
+NOV30_POSTS.forEach(np => { if (!ADDED_POSTS.some(x => x.id === np.id)) ADDED_POSTS.push(JSON.parse(JSON.stringify(np))); });
 const PATCH_ID = '2026-11-11-november-copy';
 const NOV11_CHECKS = {"sep17:d-boosted": true};
 const NOV11_PATCH = {
@@ -6639,9 +7379,19 @@ const NOV24_PATCH = {
 Object.keys(NOV24_PATCH).forEach(id => { BAKED_EDITS[id] = Object.assign({}, BAKED_EDITS[id] || {}, NOV24_PATCH[id]); });
 const PATCHES = [
   { id: PATCH_ID, edits: NOV11_PATCH, checks: NOV11_CHECKS },
-  { id: '2026-11-24-november-captions', edits: NOV24_PATCH, checks: {} }
+  { id: '2026-11-24-november-captions', edits: NOV24_PATCH, checks: {} },
+  { id: '2026-11-27-december-pack', edits: {}, checks: {}, add: DEC_POSTS },
+  { id: '2026-11-27-december-pack-r1129', edits: {}, checks: {}, replace: DEC_POSTS },
+  { id: '2026-11-27-december-no-reused-photos', edits: {}, checks: {}, replace: DEC_POSTS },
+  { id: '2026-11-27-december-photo-slots', edits: {}, checks: {}, replace: DEC_POSTS },
+  { id: '2026-11-30-december-pack-r1115', edits: {}, checks: {}, replace: DEC_POSTS },
+  { id: '2026-11-30-december-photos', edits: {}, checks: {}, replace: DEC_POSTS },
+  { id: '2026-11-30-december-photos-2', edits: {}, checks: {}, replace: DEC_POSTS },
+  { id: '2026-11-30-medishare-gm', edits: {}, checks: {}, add: NOV30_POSTS },
+  { id: '2026-11-30-medishare-gm-art', edits: {}, checks: {}, replace: NOV30_POSTS }
 ];
 const BLANK = { edits: JSON.parse(JSON.stringify(BAKED_EDITS)), extra: ADDED_POSTS.slice(), deleted: RETIRED_POSTS.slice(), checks: {"adhoc-mtwoko2z:copy":true,"sep1:d-organic":true,"sep2:d-organic":true,"sep3:d-organic":true,"sep4:d-paid":false,"sep4:d-organic":true,"sep7:d-organic":true,"sep7:d-paid":true,"sep15:d-organic":true}, notes: {}, times: {}, logoLib: {}, docs: {} };
+BLANK.patches = PATCHES.map(pt => pt.id);
 Object.assign(BLANK.checks, NOV11_CHECKS);
 // Uploaded images are far larger than a browser's local-storage budget, which is
 // what used to make a save fail once a few photos were in. On save they move to
@@ -6926,11 +7676,14 @@ class Component extends DCLogic {
     if (!todo.length) return data;
     const edits = Object.assign({}, data.edits || {});
     let checks = Object.assign({}, data.checks || {});
+    let extra = (data.extra || []).slice();
     todo.forEach(pt => {
       Object.keys(pt.edits).forEach(id => { edits[id] = Object.assign({}, edits[id] || {}, JSON.parse(JSON.stringify(pt.edits[id]))); });
       checks = Object.assign(checks, pt.checks);
+      (pt.add || []).forEach(np => { if (!extra.some(x => x.id === np.id)) extra.push(JSON.parse(JSON.stringify(np))); });
+      (pt.replace || []).forEach(np => { const i = extra.findIndex(x => x.id === np.id); const c = JSON.parse(JSON.stringify(np)); if (i >= 0) extra[i] = c; else extra.push(c); });
     });
-    return Object.assign({}, data, { edits: edits, checks: checks, patches: done.concat(todo.map(pt => pt.id)) });
+    return Object.assign({}, data, { edits: edits, checks: checks, extra: extra, patches: done.concat(todo.map(pt => pt.id)) });
   }
 
   reseedSeptCopy(data) {
