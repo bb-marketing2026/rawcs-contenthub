@@ -40,6 +40,7 @@ window.RAWCS_ART_NOV = {
   "nv13c": "assets/final/nv13-l15.jpg",
   "nv14c": "assets/final/nv14-l15.jpg",
   "nv30gm": "assets/final/nv30gm.jpg",
+  "dc01gm": "assets/final/dc01gm.jpg",
   "rcg1c": "assets/final/rcg1-l15.jpg",
   "rcg2c": "assets/final/rcg2-l15.jpg",
   "rcg3c": "assets/final/rcg3-l15.jpg",
