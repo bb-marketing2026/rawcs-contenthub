@@ -3,5 +3,11 @@
   "framework": null,
   "buildCommand": null,
   "outputDirectory": null,
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/:month((?:january|february|march|april|may|june|july|august|september|october|november|december)-\\d{4})",
+      "destination": "/index.html"
+    }
+  ]
 }
