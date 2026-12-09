@@ -2,6 +2,11 @@
 // 11 Nov 2026 (r-art11): *c / nv01d keys carry the copy-doc text edits and the larger Rotary/RAWCS lockup.
 // 11 Nov 2026 (r-l15): logos at 1.5x on every pubmat; the current keys point to the -l15 files.
 // 30 Nov 2026: nv30gm is the MediShare General Manager recruitment pubmat (built to the senior designer brief).
+// 09 Dec 2026: dec5* keys are the pack r0915 pubmats (10 to 31 Dec), with the Bondi commemoration treatment on 12, 14 and 15 Dec.
+// 09 Dec 2026: dec6* keys are the Bondi Day of Commemoration layout (12, 14 and 15 Dec).
+// 09 Dec 2026: dec7* keys replace dec6*: one commemoration direction per Bondi post (editorial, candlelight, light).
+// 09 Dec 2026: dec8* keys replace dec7*: bold versions of the Bondi posts, 15 Dec with a photo.
+// 09 Dec 2026: dec9* keys replace dec8*: the Bondi Day of Commemoration series (black, white and candlelight).
 // Each key maps to an image file in assets/final/.
 window.RAWCS_ART_NOV = {
   "nv01": "assets/final/nv01.jpg",
@@ -59,6 +64,28 @@ window.RAWCS_ART_NOV = {
   "dec4d29": "assets/final/dec4e-d29.jpg",
   "dec4d31": "assets/final/dec4f-d31.jpg",
   "dec4d02": "assets/final/dec4c-d02.jpg",
+  "dec5d10": "assets/final/dec5-d10.jpg",
+  "dec5d12": "assets/final/dec5-d12.jpg",
+  "dec5d14": "assets/final/dec5-d14.jpg",
+  "dec5d15": "assets/final/dec5-d15.jpg",
+  "dec5d16": "assets/final/dec5-d16.jpg",
+  "dec5d18": "assets/final/dec5-d18.jpg",
+  "dec5d20": "assets/final/dec5-d20.jpg",
+  "dec5d23": "assets/final/dec5-d23.jpg",
+  "dec5d29": "assets/final/dec5-d29.jpg",
+  "dec5d31": "assets/final/dec5-d31.jpg",
+  "dec6d12": "assets/final/dec6-d12.jpg",
+  "dec6d14": "assets/final/dec6-d14.jpg",
+  "dec6d15": "assets/final/dec6-d15.jpg",
+  "dec7d12": "assets/final/dec7-d12.jpg",
+  "dec7d14": "assets/final/dec7-d14.jpg",
+  "dec7d15": "assets/final/dec7-d15.jpg",
+  "dec8d12": "assets/final/dec8-d12.jpg",
+  "dec8d14": "assets/final/dec8-d14.jpg",
+  "dec8d15": "assets/final/dec8-d15.jpg",
+  "dec9d12": "assets/final/dec9-d12.jpg",
+  "dec9d14": "assets/final/dec9-d14.jpg",
+  "dec9d15": "assets/final/dec9b-d15.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
   "dc02s2": "assets/final/dc02-v3-s2.jpg",
   "dc02s3": "assets/final/dc02-v3-s3.jpg",
