@@ -7,6 +7,7 @@
 // 09 Dec 2026: dec7* keys replace dec6*: one commemoration direction per Bondi post (editorial, candlelight, light).
 // 09 Dec 2026: dec8* keys replace dec7*: bold versions of the Bondi posts, 15 Dec with a photo.
 // 09 Dec 2026: dec9* keys replace dec8*: the Bondi Day of Commemoration series (black, white and candlelight).
+// 10 Dec 2026: dec10d01 is the volunteer pubmat moved to 10 Dec, per client feedback.
 // Each key maps to an image file in assets/final/.
 window.RAWCS_ART_NOV = {
   "nv01": "assets/final/nv01.jpg",
@@ -86,6 +87,7 @@ window.RAWCS_ART_NOV = {
   "dec9d12": "assets/final/dec9-d12.jpg",
   "dec9d14": "assets/final/dec9-d14.jpg",
   "dec9d15": "assets/final/dec9b-d15.jpg",
+  "dec10d01": "assets/final/dec10b-d01.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
   "dc02s2": "assets/final/dc02-v3-s2.jpg",
   "dc02s3": "assets/final/dc02-v3-s3.jpg",
