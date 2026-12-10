@@ -6313,10 +6313,13 @@ const DEC_POSTS = [
   ],
   "siteLabel": "donations.rawcs.com.au",
   "season": "quiet",
-  "status": "09/12/2026: updated from the December caption pack r0915. Pubmat rebuilt to the new visual brief with the Bondi commemoration treatment.\n\n03/12/2026: candle vigil photo added at Shan's request (the pack brief was text only). The photo is 900 x 450, so a larger copy is needed before this goes out.\n\nOn hold until the items below are confirmed.\n\nUpdated 01 December 2026 from the December 2026 caption pack, r1119 (Week 2, Bondi, one year on; Single image). Source: NSW Government, first anniversary commemorations page and Bondi attack support pages. RAWCS appeal page, project 49 of 2025-26.\n\nFrom the pack: HOLD: CEO sign-off needed. Post in the morning, pause paid media and other posts that day, and check no scheduled post runs near 6.42pm. HOLD: confirm Unite for Bondi is still open for donations on 14 December. Note: The 12 and 14 December captions carry no slogan, because it reads wrongly in a week of remembrance.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Text only by design.",
+  "status": "10/12/2026: client feedback (Post 1 markup) applied. Caption replaced with the client's version and its corrections: carrying the weight (on removed), survivors and their families, everyone in NSW, supported the appeal, and the closing Lifeline line. Hashtags #RAWCS #RotaryAustralia added. Pubmat: one date only, 14 December 2026.\n\n09/12/2026: updated from the December caption pack r0915. Pubmat rebuilt to the new visual brief with the Bondi commemoration treatment.\n\n03/12/2026: candle vigil photo added at Shan's request (the pack brief was text only). The photo is 900 x 450, so a larger copy is needed before this goes out.\n\nOn hold until the items below are confirmed.\n\nUpdated 01 December 2026 from the December 2026 caption pack, r1119 (Week 2, Bondi, one year on; Single image). Source: NSW Government, first anniversary commemorations page and Bondi attack support pages. RAWCS appeal page, project 49 of 2025-26.\n\nFrom the pack: HOLD: CEO sign-off needed. Post in the morning, pause paid media and other posts that day, and check no scheduled post runs near 6.42pm. HOLD: confirm Unite for Bondi is still open for donations on 14 December. Note: The 12 and 14 December captions carry no slogan, because it reads wrongly in a week of remembrance.\n\nNo hashtags were supplied in the pack.\n\nArtwork: built in the hub from the pack's visual brief. Text only by design.",
   "statusType": "hold",
-  "caption": "One year on from the Bondi attack, we are thinking of the people who lost someone, and of everyone still carrying that day.\n\nUnite for Bondi remains open for anyone who would like to support survivors and families. https://donations.rawcs.com.au/49-2025-26\n\nEveryone in NSW is encouraged to pause at 6.42pm today to reflect and remember. Thank you to everyone who has given to the appeal this year.\n\nIf today feels heavy, Lifeline is on 13 11 14, at any hour.",
-  "tags": [],
+  "caption": "One year on from the tragedy at Bondi, we remember the victims and everyone still carrying the weight from that day.\n\nUnite for Bondi remains open for anyone who would like to support survivors and their families. https://donations.rawcs.com.au/49-2025-26\n\nWe encourage everyone in NSW to pause at 6:42PM today to reflect and remember. Thank you to everyone who has supported the appeal this year.\n\nIf today feels heavy, speak with someone, call Lifeline on 13 11 14.",
+  "tags": [
+   "#RAWCS",
+   "#RotaryAustralia"
+  ],
   "topic": "One year on from Bondi",
   "frames": [
    {
@@ -6324,7 +6327,7 @@ const DEC_POSTS = [
     "photo": "assets/photos/dec14-candles.jpg",
     "video": "",
     "videoName": "",
-    "kicker": "14 December 2025 to 14 December 2026",
+    "kicker": "14 December 2026",
     "headline": "One year on. We remember.",
     "highlight": "We are thinking of you.",
     "giftLine": "Pause at 6.42pm.",
@@ -7509,7 +7512,8 @@ const PATCHES = [
   { id: '2026-12-09-bondi-bold', edits: {}, checks: {}, replace: DEC_POSTS },
   { id: '2026-12-09-bondi-commemoration-series', edits: {}, checks: {}, replace: DEC_POSTS },
   { id: '2026-12-09-bondi-statement-photo', edits: {}, checks: {}, replace: DEC_POSTS },
-  { id: '2026-12-10-client-feedback', edits: { 'oct-volunteer-call': Object.assign({ frames: DEC1_VOLUNTEER_FRAMES, dateISO: '2026-12-10', slotLabel: '6b', link: 'https://donations.rawcs.com.au/Default.aspx?ProjectID=414' }, DEC1_VOLUNTEER_EDIT) }, checks: {}, replace: DEC_POSTS }
+  { id: '2026-12-10-client-feedback', edits: { 'oct-volunteer-call': Object.assign({ frames: DEC1_VOLUNTEER_FRAMES, dateISO: '2026-12-10', slotLabel: '6b', link: 'https://donations.rawcs.com.au/Default.aspx?ProjectID=414' }, DEC1_VOLUNTEER_EDIT) }, checks: {}, replace: DEC_POSTS },
+  { id: '2026-12-10-bondi-one-year-feedback', edits: {}, checks: {}, replace: DEC_POSTS }
 ];
 const BLANK = { edits: JSON.parse(JSON.stringify(BAKED_EDITS)), extra: ADDED_POSTS.slice(), deleted: RETIRED_POSTS.slice(), checks: {"adhoc-mtwoko2z:copy":true,"sep1:d-organic":true,"sep2:d-organic":true,"sep3:d-organic":true,"sep4:d-paid":false,"sep4:d-organic":true,"sep7:d-organic":true,"sep7:d-paid":true,"sep15:d-organic":true}, notes: {}, times: {}, logoLib: {}, docs: {} };
 BLANK.patches = PATCHES.map(pt => pt.id);

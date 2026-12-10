@@ -85,7 +85,7 @@ window.RAWCS_ART_NOV = {
   "dec8d14": "assets/final/dec8-d14.jpg",
   "dec8d15": "assets/final/dec8-d15.jpg",
   "dec9d12": "assets/final/dec9-d12.jpg",
-  "dec9d14": "assets/final/dec9-d14.jpg",
+  "dec9d14": "assets/final/dec9b-d14.jpg",
   "dec9d15": "assets/final/dec9b-d15.jpg",
   "dec10d01": "assets/final/dec10b-d01.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
