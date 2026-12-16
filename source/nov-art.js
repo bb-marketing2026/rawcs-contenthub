@@ -7,6 +7,7 @@
 // 09 Dec 2026: dec7* keys replace dec6*: one commemoration direction per Bondi post (editorial, candlelight, light).
 // 09 Dec 2026: dec8* keys replace dec7*: bold versions of the Bondi posts, 15 Dec with a photo.
 // 09 Dec 2026: dec9* keys replace dec8*: the Bondi Day of Commemoration series (black, white and candlelight).
+// 16 Dec 2026 (r13): dec16c5 is carousel slide 5 (My Home) with the courtyard photo.
 // 16 Dec 2026 (r12): dec16fd25 and dec16dh01 are the greeting posts in the cinema direction with a light festive touch.
 // 16 Dec 2026 (r11): dec16ed25 and dec16ch01 are the 25 Dec and 1 Jan greeting posts in the cinema direction (chosen).
 // 16 Dec 2026 (r10): dec16dd25 and dec16bh01 are the 25 Dec and 1 Jan greeting posts in the gallery direction.
@@ -124,6 +125,7 @@ window.RAWCS_ART_NOV = {
   "dec16ch01": "assets/final/dec16c-h01.jpg",
   "dec16fd25": "assets/final/dec16f-d25.jpg",
   "dec16dh01": "assets/final/dec16d-h01.jpg",
+  "dec16c5": "assets/final/dec16-c5.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
   "dc02s2": "assets/final/dc02-v3-s2.jpg",
   "dc02s3": "assets/final/dc02-v3-s3.jpg",

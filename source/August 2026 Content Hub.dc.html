@@ -6112,7 +6112,7 @@ const DEC_POSTS = [
   ],
   "siteLabel": "donations.rawcs.com.au",
   "season": "",
-  "status": "15/12/2026: client December content feedback (Brainbox_Dec_content.docx). Moved 11/12/2026 to 18/12/2026. Date change only.\n\n10/12/2026: moved from 02/12/2026 to 11/12/2026 per client feedback.\n\nClient feedback 01/12/2026 (Copy December Captions): new caption and hashtags; cover photo changed to a general Rotarians photo (Books in Homes group by the giant pencils), not the Blacktown council launch.\n\nCarousel restored on 01/12/2026 at Shan’s request. The r1119 pack had changed 2 December to a single image, Give where it is needed most; that post is kept in the hub source (GIVE_WHERE_NEEDED) to schedule later. Caption and slides are the r1115 carousel. Pack note to check with RAWCS: r1119 says the slogan is this month’s content theme, not a RAWCS campaign.\n\nArtwork: 5 slides in the season-of-giving look (dec4c1 to dec4c5): 1 cover, Blacktown launch group, Meet the people Rotarians work alongside; 2 Blacktown; 3 Taree (icon until photo); 4 Sydney (icon until photo); 5 My Home kitchen, Donate to RAWCS.",
+  "status": "16/12/2026: slide 5 (Somewhere to call home, Rotary My Home Project) photo changed from the unit kitchen to the My Home courtyard photo Shan supplied (the units, paved path and garden beds, no people). Text and layout unchanged.\n\n15/12/2026: client December content feedback (Brainbox_Dec_content.docx). Moved 11/12/2026 to 18/12/2026. Date change only.\n\n10/12/2026: moved from 02/12/2026 to 11/12/2026 per client feedback.\n\nClient feedback 01/12/2026 (Copy December Captions): new caption and hashtags; cover photo changed to a general Rotarians photo (Books in Homes group by the giant pencils), not the Blacktown council launch.\n\nCarousel restored on 01/12/2026 at Shan’s request. The r1119 pack had changed 2 December to a single image, Give where it is needed most; that post is kept in the hub source (GIVE_WHERE_NEEDED) to schedule later. Caption and slides are the r1115 carousel. Pack note to check with RAWCS: r1119 says the slogan is this month’s content theme, not a RAWCS campaign.\n\nArtwork: 5 slides in the season-of-giving look (dec4c1 to dec4c5): 1 cover, Blacktown launch group, Meet the people Rotarians work alongside; 2 Blacktown; 3 Taree (icon until photo); 4 Sydney (icon until photo); 5 My Home kitchen, Donate to RAWCS.",
   "statusType": "notstarted",
   "caption": "Swipe to see Rotarians in action through their RAWCS projects >>>\n\nThis giving season, we're sharing stories from Rotarians and the difference they're making in their communities. Keep your eyes peeled over the coming weeks to hear more!\n\nWant to help in the meantime? You can make a general donation to RAWCS here: https://donations.rawcs.com.au/64-2023-24\n\nShare Hope. Change Lives. Together.",
   "tags": [
@@ -6181,8 +6181,8 @@ const DEC_POSTS = [
     "brief": "Slide 4 of 5 from the December 2026 caption pack.\n\nFooter on every slide: tricolour stripe."
    },
    {
-    "readyImage": "dec4c5",
-    "photo": "",
+    "readyImage": "dec16c5",
+    "photo": "assets/photos/myhome-courtyard.jpg",
     "video": "",
     "videoName": "",
     "kicker": "",
@@ -6196,7 +6196,7 @@ const DEC_POSTS = [
       "tone": "gold"
      }
     ],
-    "brief": "Slide 5 of 5 from the December 2026 caption pack.\n\nFooter on every slide: tricolour stripe."
+    "brief": "Slide 5 of 5 from the December 2026 caption pack.\n\nPhoto: My Home courtyard, units either side of a paved path (supplied by Shan, 16/12/2026).\n\nFooter on every slide: tricolour stripe."
    }
   ]
  },
@@ -7669,7 +7669,8 @@ const PATCHES = [
   { id: '2026-12-16-jan01-happy-new-year', edits: {}, checks: {}, replace: DEC_POSTS, clear: { 'dec-behind-every-project': CLEAR_FIELDS_1216 } },
   { id: '2026-12-16-greetings-gallery', edits: {}, checks: {}, replace: DEC_POSTS, clear: { 'dec-seasons-greetings': CLEAR_FIELDS_1216, 'jan-happy-new-year': CLEAR_FIELDS_1216 } },
   { id: '2026-12-16-greetings-cinema', edits: {}, checks: {}, replace: DEC_POSTS, clear: { 'dec-seasons-greetings': CLEAR_FIELDS_1216, 'jan-happy-new-year': CLEAR_FIELDS_1216 } },
-  { id: '2026-12-16-greetings-cinema-festive', edits: {}, checks: {}, replace: DEC_POSTS, clear: { 'dec-seasons-greetings': CLEAR_FIELDS_1216, 'jan-happy-new-year': CLEAR_FIELDS_1216 } }
+  { id: '2026-12-16-greetings-cinema-festive', edits: {}, checks: {}, replace: DEC_POSTS, clear: { 'dec-seasons-greetings': CLEAR_FIELDS_1216, 'jan-happy-new-year': CLEAR_FIELDS_1216 } },
+  { id: '2026-12-16-carousel-myhome-photo', edits: {}, checks: {}, replace: DEC_POSTS, clear: { 'dec-share-hope-launch': CLEAR_FIELDS_1216 } }
 ];
 const BLANK = { edits: JSON.parse(JSON.stringify(BAKED_EDITS)), extra: ADDED_POSTS.slice(), deleted: RETIRED_POSTS.slice(), checks: {"adhoc-mtwoko2z:copy":true,"sep1:d-organic":true,"sep2:d-organic":true,"sep3:d-organic":true,"sep4:d-paid":false,"sep4:d-organic":true,"sep7:d-organic":true,"sep7:d-paid":true,"sep15:d-organic":true}, notes: {}, times: {}, logoLib: {}, docs: {} };
 BLANK.patches = PATCHES.map(pt => pt.id);
