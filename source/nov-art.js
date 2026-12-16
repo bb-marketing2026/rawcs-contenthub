@@ -7,6 +7,8 @@
 // 09 Dec 2026: dec7* keys replace dec6*: one commemoration direction per Bondi post (editorial, candlelight, light).
 // 09 Dec 2026: dec8* keys replace dec7*: bold versions of the Bondi posts, 15 Dec with a photo.
 // 09 Dec 2026: dec9* keys replace dec8*: the Bondi Day of Commemoration series (black, white and candlelight).
+// 16 Dec 2026 (r2): dec16d19 to dec16j04 follow the client's Rest of Dec - Jan feedback and the 4-line rule.
+// 16 Dec 2026: dec16d08 is the My Home pubmat with the supplied photo of children at the homes.
 // 15 Dec 2026: dec15d08, dec15d10, dec15d16 are the My Home, Dignity Vending Machine and Share Space pubmats revised from client feedback.
 // 10 Dec 2026: dec10d01 is the volunteer pubmat moved to 10 Dec, per client feedback.
 // Each key maps to an image file in assets/final/.
@@ -92,6 +94,17 @@ window.RAWCS_ART_NOV = {
   "dec15d08": "assets/final/dec15-d08.jpg",
   "dec15d10": "assets/final/dec15-d10.jpg",
   "dec15d16": "assets/final/dec15-d16.jpg",
+  "dec16d08": "assets/final/dec16-d08.jpg",
+  "dec16d19": "assets/final/dec16-d19.jpg",
+  "dec16d20": "assets/final/dec16-d20.jpg",
+  "dec16d22": "assets/final/dec16-d22.jpg",
+  "dec16d24": "assets/final/dec16-d24.jpg",
+  "dec16d28": "assets/final/dec16-d28.jpg",
+  "dec16d31": "assets/final/dec16-d31.jpg",
+  "dec16j01": "assets/final/dec16-j01.jpg",
+  "dec16j04": "assets/final/dec16-j04.jpg",
+  "dec16bj01": "assets/final/dec16b-j01.jpg",
+  "dec16cd20": "assets/final/dec16c-d20.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
   "dc02s2": "assets/final/dc02-v3-s2.jpg",
   "dc02s3": "assets/final/dc02-v3-s3.jpg",
