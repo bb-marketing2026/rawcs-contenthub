@@ -7,6 +7,14 @@
 // 09 Dec 2026: dec7* keys replace dec6*: one commemoration direction per Bondi post (editorial, candlelight, light).
 // 09 Dec 2026: dec8* keys replace dec7*: bold versions of the Bondi posts, 15 Dec with a photo.
 // 09 Dec 2026: dec9* keys replace dec8*: the Bondi Day of Commemoration series (black, white and candlelight).
+// 16 Dec 2026 (r12): dec16fd25 and dec16dh01 are the greeting posts in the cinema direction with a light festive touch.
+// 16 Dec 2026 (r11): dec16ed25 and dec16ch01 are the 25 Dec and 1 Jan greeting posts in the cinema direction (chosen).
+// 16 Dec 2026 (r10): dec16dd25 and dec16bh01 are the 25 Dec and 1 Jan greeting posts in the gallery direction.
+// 16 Dec 2026 (r9): dec16h01 is the second 1 Jan post (Happy New Year) with the fireworks photo; the Register post is back on dec16bj01.
+// 16 Dec 2026 (r8): dec16dj01 is the 1 Jan pubmat with the Sydney Harbour Bridge fireworks photo.
+// 16 Dec 2026 (r7): dec16cd25 is the 25 Dec photo card with the sparkler photo.
+// 16 Dec 2026 (r6): dec16bd25 adds the gum leaf line drawing to the 25 Dec pubmat.
+// 16 Dec 2026 (r5): dec16d25 is the 25 Dec Season's greetings pubmat (text only).
 // 16 Dec 2026 (r2): dec16d19 to dec16j04 follow the client's Rest of Dec - Jan feedback and the 4-line rule.
 // 16 Dec 2026: dec16d08 is the My Home pubmat with the supplied photo of children at the homes.
 // 15 Dec 2026: dec15d08, dec15d10, dec15d16 are the My Home, Dignity Vending Machine and Share Space pubmats revised from client feedback.
@@ -105,6 +113,17 @@ window.RAWCS_ART_NOV = {
   "dec16j04": "assets/final/dec16-j04.jpg",
   "dec16bj01": "assets/final/dec16b-j01.jpg",
   "dec16cd20": "assets/final/dec16c-d20.jpg",
+  "dec16d25": "assets/final/dec16-d25.jpg",
+  "dec16bd25": "assets/final/dec16b-d25.jpg",
+  "dec16cd25": "assets/final/dec16c-d25.jpg",
+  "dec16dj01": "assets/final/dec16d-j01.jpg",
+  "dec16h01": "assets/final/dec16-h01.jpg",
+  "dec16dd25": "assets/final/dec16d-d25.jpg",
+  "dec16bh01": "assets/final/dec16b-h01.jpg",
+  "dec16ed25": "assets/final/dec16e-d25.jpg",
+  "dec16ch01": "assets/final/dec16c-h01.jpg",
+  "dec16fd25": "assets/final/dec16f-d25.jpg",
+  "dec16dh01": "assets/final/dec16d-h01.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
   "dc02s2": "assets/final/dc02-v3-s2.jpg",
   "dc02s3": "assets/final/dc02-v3-s3.jpg",
