@@ -7,6 +7,10 @@
 // 09 Dec 2026: dec7* keys replace dec6*: one commemoration direction per Bondi post (editorial, candlelight, light).
 // 09 Dec 2026: dec8* keys replace dec7*: bold versions of the Bondi posts, 15 Dec with a photo.
 // 09 Dec 2026: dec9* keys replace dec8*: the Bondi Day of Commemoration series (black, white and candlelight).
+// 17 Dec 2026 (r7): dec17bd25 adds gum leaf sprigs to the 25 Dec sunset greeting.
+// 17 Dec 2026 (r6): dec17d25 is the 25 Dec greeting with the Port Phillip Bay sunset, no festive extras.
+// 17 Dec 2026 (r3): dec17bj04 is the 4 Jan filmmaking pubmat with the supplied photo (student second from left removed).
+// 17 Dec 2026: dec17j04 is the 4 Jan filmmaking pubmat as line art (camera and viewfinder), no photo or people.
 // 16 Dec 2026 (r13): dec16c5 is carousel slide 5 (My Home) with the courtyard photo.
 // 16 Dec 2026 (r12): dec16fd25 and dec16dh01 are the greeting posts in the cinema direction with a light festive touch.
 // 16 Dec 2026 (r11): dec16ed25 and dec16ch01 are the 25 Dec and 1 Jan greeting posts in the cinema direction (chosen).
@@ -126,6 +130,10 @@ window.RAWCS_ART_NOV = {
   "dec16fd25": "assets/final/dec16f-d25.jpg",
   "dec16dh01": "assets/final/dec16d-h01.jpg",
   "dec16c5": "assets/final/dec16-c5.jpg",
+  "dec17j04": "assets/final/dec17-j04.jpg",
+  "dec17bj04": "assets/final/dec17b-j04.jpg",
+  "dec17d25": "assets/final/dec17-d25.jpg",
+  "dec17bd25": "assets/final/dec17b-d25.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
   "dc02s2": "assets/final/dc02-v3-s2.jpg",
   "dc02s3": "assets/final/dc02-v3-s3.jpg",
