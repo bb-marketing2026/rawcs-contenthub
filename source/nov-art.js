@@ -7,6 +7,7 @@
 // 09 Dec 2026: dec7* keys replace dec6*: one commemoration direction per Bondi post (editorial, candlelight, light).
 // 09 Dec 2026: dec8* keys replace dec7*: bold versions of the Bondi posts, 15 Dec with a photo.
 // 09 Dec 2026: dec9* keys replace dec8*: the Bondi Day of Commemoration series (black, white and candlelight).
+// 17 Dec 2026 (r9): dec17cj04 is the 4 Jan Kingscliff pubmat from the sharper photo.
 // 17 Dec 2026 (r7): dec17bd25 adds gum leaf sprigs to the 25 Dec sunset greeting.
 // 17 Dec 2026 (r6): dec17d25 is the 25 Dec greeting with the Port Phillip Bay sunset, no festive extras.
 // 17 Dec 2026 (r3): dec17bj04 is the 4 Jan filmmaking pubmat with the supplied photo (student second from left removed).
@@ -134,6 +135,7 @@ window.RAWCS_ART_NOV = {
   "dec17bj04": "assets/final/dec17b-j04.jpg",
   "dec17d25": "assets/final/dec17-d25.jpg",
   "dec17bd25": "assets/final/dec17b-d25.jpg",
+  "dec17cj04": "assets/final/dec17c-j04.jpg",
   "dc02s1": "assets/final/dc02-v3-s1.jpg",
   "dc02s2": "assets/final/dc02-v3-s2.jpg",
   "dc02s3": "assets/final/dc02-v3-s3.jpg",
